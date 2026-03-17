@@ -10,9 +10,9 @@ The handwritten text we use here is taken from the [NorHand-v3-line](https://hug
 
 There are three ways to run this notebook:
 
-1. Download the notebook and run it. One way to do that is to rightclick on [this](https://raw.githubusercontent.com/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2025/refs/heads/main/notebooks/HTR_demo.ipynb) link and press the "Save link as" button.
+1. Download the notebook and run it. One way to do that is to rightclick on [this](https://raw.githubusercontent.com/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2026/refs/heads/main/notebooks/HTR_demo.ipynb) link and press the "Save link as" button.
 2. Clone this repository and run the notebook
-3. Open the notebook on [Google Colab](https://colab.research.google.com/github/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2025/blob/main/notebooks/HTR_demo.ipynb).
+3. Open the notebook on [Google Colab](https://colab.research.google.com/github/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2026/blob/main/notebooks/HTR_demo.ipynb).
 
 
 ## [DHLAB Demo](./DHLAB_demo.ipynb)
@@ -21,7 +21,7 @@ This notebook shows an example with the DHLAB package and how to use it to make 
 
 There are three ways to run this notebook:
 
-1. Download the notebook and run it. One way to do that is to rightclick on [this](https://raw.githubusercontent.com/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2025/refs/heads/main/notebooks/DHLAB_demo.ipynb) link and press the "Save link as" button.
+1. Download the notebook and run it. One way to do that is to rightclick on [this](https://raw.githubusercontent.com/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2026/refs/heads/main/notebooks/DHLAB_demo.ipynb) link and press the "Save link as" button.
 2. Clone this repository and run the notebook
-3. Open the notebook on [Google Colab](https://colab.research.google.com/github/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2025/blob/main/notebooks/DHLAB_demo.ipynb).
+3. Open the notebook on [Google Colab](https://colab.research.google.com/github/NationalLibraryOfNorway/dhlab-sifi2000-lecture-2026/blob/main/notebooks/DHLAB_demo.ipynb).
 
